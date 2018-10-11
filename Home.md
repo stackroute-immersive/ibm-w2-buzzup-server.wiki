@@ -1,6 +1,6 @@
 Welcome to the ibm-w2-buzzup-server wiki!
 Theatre JSON
-{
+````{
 	"thetareId":"",
 	"emailId":"",
 	"location":"",
@@ -42,4 +42,4 @@ THEATRE JSON EXAMPLE
 	"numberOfSeats":["10","20"]
 	
 	
-}
+}``````
