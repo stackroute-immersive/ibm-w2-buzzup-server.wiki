@@ -1,5 +1,4 @@
 Welcome to the ibm-w2-buzzup-server wiki!
-DISTRIBUTOR JSON
 ````{
 	
 	"id":"",
@@ -33,4 +32,4 @@ JSON EXAMPLE
 	"languages":"hindi",
 	"movieDuration":"02:44:20",
 	"movieReleaseDate":"02/04/1998"
-}`````
+}```
