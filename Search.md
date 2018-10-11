@@ -1,0 +1,72 @@
+```{
+	"theatreId":"",
+	"theatreName":"",
+	"emailId":"",
+	"theatreLocation":"",
+	"theatreCity":"",
+	"theatreLicenseNo":"",
+	"totalnumberOfSeats":"",
+	"seatLayout":{
+		"rows":,
+		"cols":,
+		"rowValues":,
+		"colValues":
+	},
+	"typesOfSeats":[""],
+	"numberOfSeats":[],
+	"id":,
+	"movieName":"",
+	"moviePoster":"",
+	"actors":"",
+	"actress":"",
+	"directors":"",
+	"movieGenres":"",
+	"synopsis":"",
+	"format":"",
+	"languages":"",
+	"movieDuration":"",
+	"movieReleaseDate":"",
+	"showNumbers":,
+	"showTimings":"",
+	"weekendsPrice":,
+	"weekdaysPrice":
+	
+}
+
+
+JSON EXAMPLE FOR MOVIE SCREENING
+{
+	"theatreId":"02",
+	"theatreName":"pvr",
+	"emailId":"abcd@gmail.com",
+	"theatreLocation":"pune",
+	"theatreCity":"sdf",
+	"theatreLicenseNo":"iri3",
+	"totalnumberOfSeats":"fsdf",
+	"seatLayout":{
+		"rows":10,
+		"cols":20,
+		"rowValues":[10,20],
+		"colValues":[1,2,5]
+	},
+	"typesOfSeats":["gold","silver"],
+	"numberOfSeats":[10,20],
+	"id":3,
+	"movieName":"and",
+	"moviePoster":"dafdsafa",
+	"actors":"asdasf",
+	"actress":"sddsv",
+	"directors":"hbcihs",
+	"movieGenres":"dfiha",
+	"synopsis":"sfi",
+	"format":"dsanfuesnjf",
+	"languages":"fdsafs",
+	"movieDuration":"02:20",
+	"movieReleaseDate":"03/12/2009",
+	"showNumbers":4,
+	"showTimings":"3pm",
+	"weekendsPrice":[10,323],
+	"weekdaysPrice":[1212,24324]
+	
+}```
+
