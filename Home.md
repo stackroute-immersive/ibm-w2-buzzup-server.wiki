@@ -1,45 +1,36 @@
 Welcome to the ibm-w2-buzzup-server wiki!
-Theatre JSON
+DISTRIBUTOR JSON
 ````{
-	"thetareId":"",
-	"emailId":"",
-	"location":"",
+	
+	"id":"",
+	"movieName":"",
+	"moviePoster":"",
 	"city":"",
-	"name":"",
-	"licenseNo":"",
-	"totalnumberOfSeats":"",
-	"screenedmovies":[""],
-	"runningmovies":[""],
-	"seatLayout":{
-		"rows": ,
-		"cols": ,
-		"rowValues":[],
-		"colValues":[]
-	},
-	"typesOfSeats":[""],
-	"numberOfSeats":[""]
-	
-	
+	"actors":"",
+	"actress":"",
+	"directors":"",
+	"movieGenres":"",
+	"synopsis":"",
+	"format":"",
+	"languages":"",
+	"movieDuration":"",
+	"movieReleaseDate":""
 }
-THEATRE JSON EXAMPLE
+
+
+JSON EXAMPLE
 {
-	"thetareId":"001",
-	"emailId":"utkarsh@gmail.com",
-	"location":"new road",
-	"city":"patna",
-	"name":"regent",
-	"licenseNo":"pq90012",
-	"totalnumberOfSeats":"15",
-	"screenedmovies":["pk","raees","ddlj"],
-	"runningmovies":["pk","ddlj"],
-	"seatLayout":{
-		"rows":8,
-		"cols":6,
-		"rowValues":[1,2,3,4],
-		"colValues":[2,9,7]
-	},
-	"typesOfSeats":["gold","silver"],
-	"numberOfSeats":["10","20"]
-	
-	
-}``````
+	"id":"01",
+	"movieName":"raees",
+	"moviePoster":"new",
+	"city":"pune",
+	"actors":"srk",
+	"actress":"kajol",
+	"directors":"yash chopra",
+	"movieGenres":"romantic",
+	"synopsis":"good to watch",
+	"format":"latest",
+	"languages":"hindi",
+	"movieDuration":"02:44:20",
+	"movieReleaseDate":"02/04/1998"
+}`````
